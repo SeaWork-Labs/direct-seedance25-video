@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 2.5 / Grok 视频导演"
+  short_description: "用状态账本、镜头模式与自动审计编译Seedance或Grok视频提示词"
+  default_prompt: "使用 $direct-seedance25-video，根据我的剧情与参考素材建立连续性状态账本，编译并审计可直接生成的Seedance或Grok视频提示词。"

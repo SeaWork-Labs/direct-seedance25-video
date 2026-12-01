@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "将剧情、分镜和多模态参考素材编译为可直接生成、审查和局部返修的 Seedance 2.5 或 Grok Imagine 视频提示词。"
+}
